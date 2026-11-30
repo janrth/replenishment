@@ -4,12 +4,9 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
-### Added
+## [0.2.0] - 2026-11-30
 
-- Revenue-only weighted-lost-sales objective with actual procurement-budget
-  accounting preserved; default total-cost objective remains unchanged.
-- Executed revenue and operating-profit notebooks with matched generated data,
-  exact worked allocations, reconciled financial ledgers and budget/stock plots.
+### Added
 
 - Optional `solver` extra with SciPy/HiGHS deterministic and scenario-tree
   rolling-horizon integer policies, including fixed charges, MOQ and case packs.
@@ -19,7 +16,10 @@ All notable changes to this project will be documented in this file.
   strict solve-status/feasibility checks and independent integer replay.
 - Three executed solver notebooks with individual/aggregate stock and missed-sales
   plots, plus a shared-resource plot for coordinated planning; optional-solver CI.
-
+- Revenue-only weighted-lost-sales objective with actual procurement-budget
+  accounting preserved; default total-cost objective remains unchanged.
+- Executed revenue and operating-profit notebooks with matched generated data,
+  exact worked allocations, reconciled financial ledgers and budget/stock plots.
 - Optional PyTorch `advanced` extra, structured neural residual policy with
   supervised training, pure-Python deployment and numeric JSON checkpoints.
 - Single-item HDPO with differentiable lost-sales rollouts, separate exact
@@ -27,10 +27,6 @@ All notable changes to this project will be documented in this file.
 - Solver-free mean/CVaR/blended/worst-scenario candidate search and matching
   differentiable risk objectives, including fractional CVaR tails.
 - Three executed advanced-method notebooks and CPU learning tests in CI.
-- Standardized all nine new-method notebooks on generated standard rows/DataFrames,
-  per-article policy inspection, simulation/decision tables and the existing
-  individual/aggregate stock and missed-sales plotting workflow.
-
 - Six independent-item, solver-free policies: static base-stock, constant-order,
   capped base-stock, independent `(s,S)`, projected inventory-level and
   protection-period quantile targeting.
@@ -39,6 +35,9 @@ All notable changes to this project will be documented in this file.
 - Immutable dated receipt observations, explicit lost-sales metric aliases,
   per-item candidate-policy cost search, generic standard-row config building,
   and policy metadata.
+- Standardized all nine new-method notebooks on generated standard rows/DataFrames,
+  per-article policy inspection, simulation/decision tables and the existing
+  individual/aggregate stock and missed-sales plotting workflow.
 - Documented event timing, model assumptions and boundaries for future shared
   constraint, solver and research PRs.
 
